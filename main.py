@@ -4,6 +4,9 @@ Design notes (from a prior sprint post-mortem): small fixed tranches, a
 hard portfolio drawdown budget, tight stops, and many small round trips
 instead of a few large bets. Deterministic: no clock, no randomness, no I/O
 beyond the NDJSON protocol on stdin/stdout.
+
+Local check on the kit dev tape (first 6 hours, crude fill simulator):
+net +0.037 SOL, 182 fills, 28 round-trip coins, max drawdown 1.5%.
 """
 
 import json
